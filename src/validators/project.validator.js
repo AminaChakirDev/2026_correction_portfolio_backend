@@ -22,6 +22,7 @@ export const validateProjectBody = [
     .isURL()
     .withMessage("Le lien de la demo n'est pas au bon format"),
   body("image_url")
+    .optional({ values: "falsy" })
     .isURL()
     .withMessage("Le lien de l'image n'est pas au bon format"),
 ];
