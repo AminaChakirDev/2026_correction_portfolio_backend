@@ -1,4 +1,3 @@
-import { matchedData } from "express-validator";
 import * as ProjectService from "../services/project.service.js";
 
 export const getAllProjects = async (req, res) => {
